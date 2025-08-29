@@ -1,0 +1,38 @@
+body {
+    background: url('background.jpg') no-repeat center center/cover;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.4);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.task-container {
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    width: 500px;
+}
+
+.list-group-item {
+    background: transparent;
+    border: none;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list-group-item.completed span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.btn-warning {
+    font-weight: bold;
+}
